@@ -1,0 +1,10 @@
+*.xlsx
+*.xls
+*.jpeg
+*.jpg
+*.png
+.env
+env
+__pycache__/
+*.pyc
+.DS_Store
